@@ -1,7 +1,7 @@
 /**
  * @file tmp117.ipp
  * @brief TMP117 driver implementation, included by `tmp117.hpp`.
- * @copyright Copyright (c) 2026 The driver-tmp117 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * Section and page numbers refer to SNOSD82D, the TMP117 datasheet, Rev. D.
  */
