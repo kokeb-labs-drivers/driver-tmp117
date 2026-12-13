@@ -34,3 +34,9 @@ version bump (a minor bump before 1.0).
 - Host tests against a register model written from the datasheet, a fuzz target, a host example, an ESP-IDF example and
   the documentation site with its figures.
 - Not included: the SMBus alert response (returns `Unsupported`), the TMP116 and TMP119, any run on hardware.
+
+### Changed
+
+- **plan-driver skill: the driver stands on its own.** The plan no longer surveys kb-core or proposes
+  concepts to it; section 5 lists what the driver asks of its own port and board instead.
+
