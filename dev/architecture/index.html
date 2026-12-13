@@ -1000,7 +1000,7 @@
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>Top to bottom, each arrow is a call. Your application calls one object, whose public calls are listed from the umbrella header in inc/. The core turns each call into register reads and writes and hands them to the port contract (the CRTP base in inc/*_interface.hpp), which forwards them, at compile time, to the hooks of the port class you write; your port moves the bytes on the bus. The notes on the right say which layers stay the same on every MCU and which one you write. A library without a port contract has only the first two layers.</p>
-<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d9af1ce4404e57ffa9d7793a05ddc41e18019229/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d9af1ce4404e57ffa9d7793a05ddc41e18019229/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a> <code>I2cInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d9af1ce4404e57ffa9d7793a05ddc41e18019229/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
+<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a> <code>I2cInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
 </details>
 <h2 id="layers">Layers<a class="headerlink" href="#layers" title="Permanent link">&para;</a></h2>
 <table>
@@ -1014,17 +1014,17 @@
 <tbody>
 <tr>
 <td>Core</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d9af1ce4404e57ffa9d7793a05ddc41e18019229/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d9af1ce4404e57ffa9d7793a05ddc41e18019229/src/tmp117.ipp"><code>src/tmp117.ipp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/src/tmp117.ipp"><code>src/tmp117.ipp</code></a></td>
 <td>Lifecycle, the shadow of the chip's registers, conversions, the flag latch, reset evidence, the EEPROM sequence, timeouts, errors</td>
 </tr>
 <tr>
 <td>Types and registers</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d9af1ce4404e57ffa9d7793a05ddc41e18019229/inc/tmp117_types.hpp"><code>inc/tmp117_types.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d9af1ce4404e57ffa9d7793a05ddc41e18019229/inc/tmp117_registers.hpp"><code>inc/tmp117_registers.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/inc/tmp117_types.hpp"><code>inc/tmp117_types.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/inc/tmp117_registers.hpp"><code>inc/tmp117_registers.hpp</code></a></td>
 <td><code>Error</code>, <code>Result&lt;T&gt;</code>, <code>Config</code>, the cycle-time table, unit conversion; the register map and the bit fields</td>
 </tr>
 <tr>
 <td>Port contract</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d9af1ce4404e57ffa9d7793a05ddc41e18019229/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></td>
 <td>The CRTP base, the <code>I2cPort</code> concept, the bus requirements, <code>RegisterBus</code> (pointer and word framing)</td>
 </tr>
 <tr>
@@ -1034,7 +1034,7 @@
 </tr>
 <tr>
 <td>Kconfig layer</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d9af1ce4404e57ffa9d7793a05ddc41e18019229/inc/tmp117_kconfig.hpp"><code>inc/tmp117_kconfig.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/inc/tmp117_kconfig.hpp"><code>inc/tmp117_kconfig.hpp</code></a></td>
 <td>Optional: a <code>Config</code> from ESP-IDF menuconfig</td>
 </tr>
 </tbody>
@@ -1084,19 +1084,19 @@
 <tbody>
 <tr>
 <td>The public API</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d9af1ce4404e57ffa9d7793a05ddc41e18019229/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></td>
 </tr>
 <tr>
 <td>How a call is implemented</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d9af1ce4404e57ffa9d7793a05ddc41e18019229/src/tmp117.ipp"><code>src/tmp117.ipp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/src/tmp117.ipp"><code>src/tmp117.ipp</code></a></td>
 </tr>
 <tr>
 <td>Register addresses and bits</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d9af1ce4404e57ffa9d7793a05ddc41e18019229/inc/tmp117_registers.hpp"><code>inc/tmp117_registers.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/inc/tmp117_registers.hpp"><code>inc/tmp117_registers.hpp</code></a></td>
 </tr>
 <tr>
 <td>The port contract</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d9af1ce4404e57ffa9d7793a05ddc41e18019229/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></td>
 </tr>
 </tbody>
 </table>
