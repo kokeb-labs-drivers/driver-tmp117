@@ -1,7 +1,7 @@
 /**
  * @file tmp117_registers.hpp
  * @brief TMP117 register map: pointers, bit fields and reset values (datasheet section 7.6).
- * @copyright Copyright (c) 2026 The driver-tmp117 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Every register is 16 bits wide, sent most significant byte first (SNOSD82D section 7.5.3.1,

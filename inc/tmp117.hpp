@@ -1,7 +1,7 @@
 /**
  * @file tmp117.hpp
  * @brief TMP117 driver: the one header to include.
- * @copyright Copyright (c) 2026 The driver-tmp117 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * `tmp117::TMP117<Port>` drives one TMP117 digital temperature sensor through a platform port you
