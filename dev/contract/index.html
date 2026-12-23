@@ -1204,7 +1204,7 @@ this page states only what is specific to it. A change to anything here is a bre
 <h2 id="switch-off-decision-table">Switch-off decision table<a class="headerlink" href="#switch-off-decision-table" title="Permanent link">&para;</a></h2>
 <p>The specification of <code>Deinitialize()</code> and <code>SetMode(Mode::Shutdown)</code>; the code follows it row by row (<code>switchOff()</code>
 and <code>lockBeforeSwitchOff()</code> in <code>src/tmp117.ipp</code>), and each row has a test in
-<a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/test_switch_off.cpp"><code>tests/test_switch_off.cpp</code></a> named after it. An EEPROM_UL reply is <em>clean</em> when bits
+<a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/test_switch_off.cpp"><code>tests/test_switch_off.cpp</code></a> named after it. An EEPROM_UL reply is <em>clean</em> when bits
 13:0 read 0 (Table 7-10, p. 30); a failed read and a reply with any of those bits set are <em>no evidence</em>. A clean reply
 is <em>busy</em> when EEPROM_Busy (bit 14) reads 1, whatever EUN reads. <code>R</code> is a read of EEPROM_UL, <code>L</code> the lock write
 (EEPROM_UL = 0000h), <code>S</code> the Configuration write with MOD = 01, <code>C</code> a Configuration write of <code>SetMode()</code> (MOD = 01 from

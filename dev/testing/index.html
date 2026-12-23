@@ -1228,85 +1228,85 @@ build with the firmware's flags, <code>-fno-exceptions -fno-rtti</code>, and war
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/test_tmp117.cpp"><code>tests/test_tmp117.cpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/test_tmp117.cpp"><code>tests/test_tmp117.cpp</code></a></td>
 <td>Lifecycle, identity, power-up, golden frames, measurement, one-shot, flag latch, ALERT pin, setters, doubt and settle, reset evidence, resets, optional hooks</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/test_eeprom.cpp"><code>tests/test_eeprom.cpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/test_eeprom.cpp"><code>tests/test_eeprom.cpp</code></a></td>
 <td>The programming sequence, the relock on every failure path (a NACK at each write), timeouts, the traceability words, the readings of ambiguities A2, A5 and A6</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/test_faults.cpp"><code>tests/test_faults.cpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/test_faults.cpp"><code>tests/test_faults.cpp</code></a></td>
 <td>Stuck lines, a flipped reply, a reset injected at every transfer of a script, no write after reset evidence, every ambiguity reading through a whole session</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/test_safety_regressions.cpp"><code>tests/test_safety_regressions.cpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/test_safety_regressions.cpp"><code>tests/test_safety_regressions.cpp</code></a></td>
 <td>Switch-off after a failed settle, start-up on an unlocked EEPROM, a one-shot under both readings of A19, a raw read during a one-shot, a line stuck at 0 on the status and identity reads, switch-off of an uninitialised driver whose reads fail, the switch-off force flag, a reserved EEPROM_UL bit, the one-shot doubt cleared by a write</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/test_switch_off.cpp"><code>tests/test_switch_off.cpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/test_switch_off.cpp"><code>tests/test_switch_off.cpp</code></a></td>
 <td>One test per row of the <a href="../contract/#switch-off-decision-table">switch-off decision table</a>, a sweep over every pattern of failed transfers of the call, and the third review round's probes (<code>regress-r3-*</code>)</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/test_bus_faults.cpp"><code>tests/test_bus_faults.cpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/test_bus_faults.cpp"><code>tests/test_bus_faults.cpp</code></a></td>
 <td>Every transfer of every operation failing in turn is reported as <code>Bus</code></td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/fuzz/fuzz_tmp117.cpp"><code>tests/fuzz/</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/fuzz/fuzz_tmp117.cpp"><code>tests/fuzz/</code></a></td>
 <td>The fuzz target; CTest replays its corpus (<code>tmp117_fuzz_tmp117_corpus</code>), see below</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/test_errors.cpp"><code>tests/test_errors.cpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/test_errors.cpp"><code>tests/test_errors.cpp</code></a></td>
 <td>The base <code>Error</code> values are 0 to 9; every chip-specific value (16 and up) is returned by some call</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/test_version.cpp"><code>tests/test_version.cpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/test_version.cpp"><code>tests/test_version.cpp</code></a></td>
 <td>The version getters follow the generated header (also against a 9.8.7 probe)</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/test_kconfig.cpp"><code>tests/test_kconfig.cpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/test_kconfig.cpp"><code>tests/test_kconfig.cpp</code></a></td>
 <td><code>KconfigDefaults()</code> with and without <code>CONFIG_</code> values</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/compile_fail/port_without_delay.cpp"><code>tests/compile_fail/</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/compile_fail/port_without_delay.cpp"><code>tests/compile_fail/</code></a></td>
 <td>Code that must not compile, each for its <code>EXPECT:</code> diagnostic: a port without <code>DelayUs()</code>, a <code>void ReadAlertPin()</code>, a <code>DelayUs(uint16_t)</code>, a hook with a narrowed parameter or without <code>noexcept</code>, an invalid <code>CheckedConfig</code>, a class that is not a port</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/mock_tmp117.hpp"><code>tests/mock_tmp117.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/mock_tmp117.hpp"><code>tests/mock_tmp117.hpp</code></a></td>
 <td>The register model, with its own register map; the bus framing is in <code>mock_tmp117_bus.hpp</code></td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/test_model.cpp"><code>tests/test_model.cpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/test_model.cpp"><code>tests/test_model.cpp</code></a></td>
 <td>The model's register map, reset values, Table 7-7 and Table 7-1 against the driver's, with <code>static_assert</code>; the model's own behaviour</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/test_support.hpp"><code>tests/test_support.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/test_support.hpp"><code>tests/test_support.hpp</code></a></td>
 <td>A driver on a mock port (<code>Rig</code>) and the helpers the tests share</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/check_version_copy.cmake"><code>tests/check_version_copy.cmake</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/check_version_copy.cmake"><code>tests/check_version_copy.cmake</code></a></td>
 <td><code>_config/Doxyfile</code> carries the CMake version</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/examples/host/README.md"><code>examples/host/</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/examples/host/README.md"><code>examples/host/</code></a></td>
 <td>The host example, built with the test flags and run (<code>tmp117_host_example</code>)</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/check_install.cmake"><code>tests/check_install.cmake</code></a></td>
-<td>Installs into a scratch prefix and builds <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/install_consumer/CMakeLists.txt"><code>tests/install_consumer/</code></a> with <code>find_package(tmp117)</code></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/check_install.cmake"><code>tests/check_install.cmake</code></a></td>
+<td>Installs into a scratch prefix and builds <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/install_consumer/CMakeLists.txt"><code>tests/install_consumer/</code></a> with <code>find_package(tmp117)</code></td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/check_doxygen.cmake"><code>tests/check_doxygen.cmake</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/check_doxygen.cmake"><code>tests/check_doxygen.cmake</code></a></td>
 <td>Doxygen with <code>_config/Doxyfile</code> and warnings as errors, when <code>doxygen</code> is installed</td>
 </tr>
 </tbody>
 </table>
 <h3 id="the-model-stands-alone">The model stands alone<a class="headerlink" href="#the-model-stands-alone" title="Permanent link">&para;</a></h3>
-<p><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/mock_tmp117.hpp"><code>tests/mock_tmp117.hpp</code></a> is written from the datasheet, not from the driver: it does not
+<p><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/mock_tmp117.hpp"><code>tests/mock_tmp117.hpp</code></a> is written from the datasheet, not from the driver: it does not
 include <code>tmp117_registers.hpp</code> or <code>tmp117_types.hpp</code>. Its register map, field masks, reset values, cycle-time table
 and timing are its own (namespace <code>tmp117_test::chip</code>, each with the datasheet section), so a wrong constant in the
 driver cannot hide behind the same wrong constant in the model (handbook KB-TST-030).
-<a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/test_model.cpp"><code>tests/test_model.cpp</code></a> compares the two at compile time:</p>
+<a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/test_model.cpp"><code>tests/test_model.cpp</code></a> compares the two at compile time:</p>
 <div class="language-cpp highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1">// Register map (Table 7-3, p. 25).</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="k">static_assert</span><span class="p">((</span><span class="n">chip</span><span class="o">::</span><span class="n">kTempResult</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">reg</span><span class="o">::</span><span class="n">kTempResult</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;&amp;</span>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">              </span><span class="p">(</span><span class="n">chip</span><span class="o">::</span><span class="n">kConfiguration</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">reg</span><span class="o">::</span><span class="n">kConfiguration</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;&amp;</span>
@@ -1350,7 +1350,7 @@ mode of the model and a test that fails on the code before the fix; a chip with 
 model (here <code>Elapse()</code>, driven by the mock port's <code>DelayUs()</code>).</p>
 <h2 id="fuzz-tests">Fuzz tests<a class="headerlink" href="#fuzz-tests" title="Permanent link">&para;</a></h2>
 <p>Everything the driver reads comes from the chip over the bus, so the data read is what a noisy cable, a wrong part
-or a broken chip controls. <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/fuzz/fuzz_tmp117.cpp"><code>tests/fuzz/fuzz_tmp117.cpp</code></a> lets libFuzzer choose a
+or a broken chip controls. <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/fuzz/fuzz_tmp117.cpp"><code>tests/fuzz/fuzz_tmp117.cpp</code></a> lets libFuzzer choose a
 configuration, then up to 64 driver calls, and on every bus transfer what the bus does: pass it to the model, fail
 it, flip bits of the data read or replace it, lose an acknowledged write, or store a write and lose its
 acknowledge.
@@ -1393,7 +1393,7 @@ the datasheet defines, and every state the driver must never reach.</p>
 </span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>./build-fuzz/tests/fuzz/fuzz_tmp117<span class="w"> </span>-max_total_time<span class="o">=</span><span class="m">120</span><span class="w"> </span>tests/fuzz/corpus/fuzz_tmp117
 </span></code></pre></div>
 <p>The same file also builds without libFuzzer as <code>fuzz_replay_fuzz_tmp117</code>, and CTest replays every input in
-<a href="https://github.com/kokeb-labs-drivers/driver-tmp117/tree/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/fuzz/corpus/fuzz_tmp117"><code>tests/fuzz/corpus/fuzz_tmp117/</code></a> on GCC and Clang
+<a href="https://github.com/kokeb-labs-drivers/driver-tmp117/tree/4a4da3adce19ab3db6c52e820871addab795618a/tests/fuzz/corpus/fuzz_tmp117"><code>tests/fuzz/corpus/fuzz_tmp117/</code></a> on GCC and Clang
 (<code>tmp117_fuzz_tmp117_corpus</code>): the seeds (<code>seed-*</code>, <code>start-*</code>), and every input that ever broke a promise
 (<code>regress-*</code>, fourteen today), so a fixed bug stays fixed.
 CI fuzzes for 120 s on every pull request, from the seeds plus a corpus it keeps between runs
@@ -1401,7 +1401,7 @@ CI fuzzes for 120 s on every pull request, from the seeds plus a corpus it keeps
 <h2 id="quality-gates">Quality gates<a class="headerlink" href="#quality-gates" title="Permanent link">&para;</a></h2>
 <p>The <code>Host quality</code> job measures the library code, <code>inc/</code> and <code>src/</code> only (tests and examples are left out), and
 fails when a value is over the limits of this repository's assurance level, <code>high</code> (set in
-<a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/.kokeb/handbook.yml"><code>.kokeb/handbook.yml</code></a>, defined by the handbook's ADR-0020):</p>
+<a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/.kokeb/handbook.yml"><code>.kokeb/handbook.yml</code></a>, defined by the handbook's ADR-0020):</p>
 <table>
 <thead>
 <tr>
@@ -1467,10 +1467,10 @@ fails when a value is over the limits of this repository's assurance level, <cod
 </span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>cmake<span class="w"> </span>--build<span class="w"> </span>build-san<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>ctest<span class="w"> </span>--test-dir<span class="w"> </span>build-san<span class="w"> </span>--output-on-failure
 </span></code></pre></div>
 <p>The fuzz gate runs locally as shown in <a href="#fuzz-tests">Fuzz tests</a>.</p>
-<p>clang-tidy 20 (<a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/_config/.clang-tidy"><code>_config/.clang-tidy</code></a>: bugprone, CERT, clang-analyzer,
+<p>clang-tidy 20 (<a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/_config/.clang-tidy"><code>_config/.clang-tidy</code></a>: bugprone, CERT, clang-analyzer,
 cppcoreguidelines, modernize, performance, portability and readability, each disabled check with its reason) and
 cppcheck (strict) run in the <code>C++ lint</code> and <code>Repository checks</code> jobs and fail on any finding.</p>
-<p>The <code>MISRA</code> job (<a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/.github/workflows/ci-misra.yml"><code>ci-misra.yml</code></a>) runs the shared <code>ru-misra</code> workflow of
+<p>The <code>MISRA</code> job (<a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/.github/workflows/ci-misra.yml"><code>ci-misra.yml</code></a>) runs the shared <code>ru-misra</code> workflow of
 ci-tools at level <code>high</code>: it traces a host build and the Cortex-M build (<code>tmp117_optimised_build</code>) of every
 translation unit, checks them against MISRA C++:2023 and the handbook's C++20 profile (the CodeQL coding-standards
 and profile packs, plus the validated clang-tidy and cppcheck checks), and reports each finding against the
@@ -1563,12 +1563,12 @@ PyYAML is missing), lints <code>tests/install_consumer/main.cpp</code> with clan
 by its own CMake project, so it is not in the host build's compilation database), and checks the first-push gitlink:
 after <code>git add -A</code>, <code>examples/esp32/scripts</code> must be a gitlink (mode 160000).</p>
 <h2 id="documentation-snippets">Documentation snippets<a class="headerlink" href="#documentation-snippets" title="Permanent link">&para;</a></h2>
-<p>Every C++ block on this site is included from <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/tests/docs/my_port.hpp"><code>tests/docs/</code></a>, which the host build
+<p>Every C++ block on this site is included from <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/tests/docs/my_port.hpp"><code>tests/docs/</code></a>, which the host build
 compiles (target <code>tmp117_doc_snippets</code>) with the driver instantiated over the documented port. A change to
 the API that breaks a page breaks the build first. The README's example is a generated copy of the same file;
 <code>kokeb-docs check</code> fails when it drifts.</p>
 <h2 id="ci-workflows">CI workflows<a class="headerlink" href="#ci-workflows" title="Permanent link">&para;</a></h2>
-<p>Everything runs from <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/d1830a2571075793ee23be6892bdb00b02a8e9ce/.github/workflows/ci.yml"><code>ci.yml</code></a>, which calls one workflow file per check and ends in
+<p>Everything runs from <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/.github/workflows/ci.yml"><code>ci.yml</code></a>, which calls one workflow file per check and ends in
 the <code>CI gate</code> job, the single required check (<code>CI gate / gate</code>).</p>
 <table>
 <thead>
