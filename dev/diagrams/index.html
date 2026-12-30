@@ -76,7 +76,7 @@
 
 
     
-  <link rel="stylesheet" href="../assets/kokeb/kokeb.css">
+  <link rel="stylesheet" href="../assets/kokeb/kokeb.css"><link rel="stylesheet" href="../assets/kokeb/kb-learn.css">
 
     
       
@@ -1095,6 +1095,22 @@ committed figure no longer matches the code. Each figure below lists the files i
 <p>Two participants, the host and the TMP117. The host sends START, address 0x48 with the write bit and the pointer byte 0x00, Temp_Result. It repeats START with address 0x48 and the read bit. The chip returns the high byte and the low byte of the register. The host answers the last byte with NACK and ends the transaction with STOP.</p>
 <p>Drawn from: <a href="../model/bus-frame.seq.yml"><code>docs/model/bus-frame.seq.yml</code></a>.</p>
 </details>
+<details class="kb-figure-steps">
+<summary>Step through this figure</summary>
+<div class="kb-walk">
+<ol class="kb-stack" id="kb-seq-bus-frame-1" aria-label="Participants of the figure">
+<li data-layer="host"><span><b>Host</b></span></li>
+<li data-layer="chip"><span><b>TMP117</b></span></li>
+</ol>
+<div class="kb-tour" data-stack="kb-seq-bus-frame-1">
+<div class="kb-tour__step" data-layer="host chip"><p><strong>Host</strong> calls <strong>TMP117</strong>: <code>START, 0x48 + W, 0x00 (Temp_Result)</code></p></div>
+<div class="kb-tour__step" data-layer="host chip"><p><strong>Host</strong> calls <strong>TMP117</strong>: <code>repeated START, 0x48 + R</code></p></div>
+<div class="kb-tour__step" data-layer="chip host"><p><strong>TMP117</strong> answers <strong>Host</strong> with <code>high byte, low byte</code></p></div>
+<div class="kb-tour__step" data-layer="host chip"><p><strong>Host</strong> calls <strong>TMP117</strong>: <code>NACK, STOP</code></p></div>
+</div>
+</div>
+</details>
+
 <p>Hardware description: <a href="../model/bus-frame.seq.yml"><code>docs/model/bus-frame.seq.yml</code></a></p>
 <p>Drawn from:</p>
 <ul>
@@ -1141,14 +1157,14 @@ committed figure no longer matches the code. Each figure below lists the files i
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>The TMP117's function blocks inside its outline. Arrows between blocks carry signals or data in the direction they point (both ways where they have two heads). The package pins stand on the left and right edges with their numbers, each wired to the block it reaches.</p>
-<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
+<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
 </details>
 <p>Hardware description: <a href="../hardware.yml"><code>docs/hardware.yml</code></a></p>
 <p>Drawn from:</p>
 <ul>
 <li><a href="../hardware.yml"><code>docs/hardware.yml</code></a></li>
-<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></li>
-<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></li>
+<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></li>
+<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></li>
 </ul>
 <h2 id="what-the-tmp117-does">What the TMP117 does<a class="headerlink" href="#what-the-tmp117-does" title="Permanent link">&para;</a></h2>
 <figure class="kb-figure">
@@ -1159,14 +1175,14 @@ committed figure no longer matches the code. Each figure below lists the files i
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>Each card is one function of the TMP117: an icon, its name and what it does for the application. The filled pill says how this driver covers it (legend below); the outlined pills are the chip registers behind it. The coverage table in the README gives the driver calls and the datasheet section of each card.</p>
-<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
+<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
 </details>
 <p>Hardware description: <a href="../hardware.yml"><code>docs/hardware.yml</code></a></p>
 <p>Drawn from:</p>
 <ul>
 <li><a href="../hardware.yml"><code>docs/hardware.yml</code></a></li>
-<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></li>
-<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></li>
+<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></li>
+<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></li>
 </ul>
 <h2 id="tmp117-typical-connections">TMP117: Typical connections<a class="headerlink" href="#tmp117-typical-connections" title="Permanent link">&para;</a></h2>
 <figure class="kb-figure">
@@ -1177,14 +1193,14 @@ committed figure no longer matches the code. Each figure below lists the files i
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>A schematic. The MCU is on the left, each of its pins level with the chip pin it connects to; above each wire is the hook of the driver's port that drives or reads it. Supply pins point up to their supply and decoupling, ground pins down. Pins on the right carry the loads and the pins tied to a supply or ground; a cross marks a pin left open. A dot is a junction; wires that cross without a dot are not connected.</p>
-<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
+<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
 </details>
 <p>Hardware description: <a href="../hardware.yml"><code>docs/hardware.yml</code></a></p>
 <p>Drawn from:</p>
 <ul>
 <li><a href="../hardware.yml"><code>docs/hardware.yml</code></a></li>
-<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></li>
-<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></li>
+<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></li>
+<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></li>
 </ul>
 <h2 id="tmp117-i2c-register-word">TMP117: I2C register word<a class="headerlink" href="#tmp117-i2c-register-word" title="Permanent link">&para;</a></h2>
 <figure class="kb-figure">
@@ -1195,14 +1211,14 @@ committed figure no longer matches the code. Each figure below lists the files i
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>One I2C register word of the TMP117, 24 bits in a row from the most significant (left, sent first) to the least significant (right). Each row is one kind of frame; each coloured box a field, with its first and last bit number under it.</p>
-<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
+<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
 </details>
 <p>Hardware description: <a href="../hardware.yml"><code>docs/hardware.yml</code></a></p>
 <p>Drawn from:</p>
 <ul>
 <li><a href="../hardware.yml"><code>docs/hardware.yml</code></a></li>
-<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></li>
-<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></li>
+<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></li>
+<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></li>
 </ul>
 <h2 id="tmp117">TMP117<a class="headerlink" href="#tmp117" title="Permanent link">&para;</a></h2>
 <figure class="kb-figure">
@@ -1213,14 +1229,14 @@ committed figure no longer matches the code. Each figure below lists the files i
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>The TMP117 in the middle, drawn as its WSON-6 package. On the left the MCU that runs the driver, joined to it by I2C. To the right, what the chip drives, in the order the power flows. Below it, what the chip reads back. The tiles at the bottom are the headline numbers, each with the datasheet section and page it comes from.</p>
-<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
+<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
 </details>
 <p>Hardware description: <a href="../hardware.yml"><code>docs/hardware.yml</code></a></p>
 <p>Drawn from:</p>
 <ul>
 <li><a href="../hardware.yml"><code>docs/hardware.yml</code></a></li>
-<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></li>
-<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></li>
+<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></li>
+<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></li>
 </ul>
 <h2 id="tmp117-package-wson-6">TMP117 package, WSON-6<a class="headerlink" href="#tmp117-package-wson-6" title="Permanent link">&para;</a></h2>
 <figure class="kb-figure">
@@ -1231,14 +1247,14 @@ committed figure no longer matches the code. Each figure below lists the files i
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>The TMP117 package seen from the top and, when the height is known, from the side, drawn to scale: 2.0 x 2.0 x 0.8 mm. The arrows carry the datasheet's dimensions, the dot marks pin 1 and the pads are numbered counter-clockwise from it, coloured by the pin's electrical type (legend below). Pads sit centred on each side at the stated pitch; the datasheet's land pattern is the reference for a board.</p>
-<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
+<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
 </details>
 <p>Hardware description: <a href="../hardware.yml"><code>docs/hardware.yml</code></a></p>
 <p>Drawn from:</p>
 <ul>
 <li><a href="../hardware.yml"><code>docs/hardware.yml</code></a></li>
-<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></li>
-<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></li>
+<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></li>
+<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></li>
 </ul>
 <h2 id="tmp117-pinout-wson-6">TMP117 pinout, WSON-6<a class="headerlink" href="#tmp117-pinout-wson-6" title="Permanent link">&para;</a></h2>
 <figure class="kb-figure">
@@ -1249,14 +1265,14 @@ committed figure no longer matches the code. Each figure below lists the files i
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>The TMP117 seen from the top, in its WSON-6 package. Pin 1 is marked by the dot; the numbers run counter-clockwise from it. Each pad is coloured by the pin's electrical type (legend below). Next to it is the pin's name and, in mono, the hook of the driver's port that drives or reads it; a pin without a hook is not used by the driver. The dashed square is the exposed pad.</p>
-<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
+<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
 </details>
 <p>Hardware description: <a href="../hardware.yml"><code>docs/hardware.yml</code></a></p>
 <p>Drawn from:</p>
 <ul>
 <li><a href="../hardware.yml"><code>docs/hardware.yml</code></a></li>
-<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></li>
-<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></li>
+<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></li>
+<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></li>
 </ul>
 <h2 id="wiring-typical-connections">Wiring: Typical connections<a class="headerlink" href="#wiring-typical-connections" title="Permanent link">&para;</a></h2>
 <figure class="kb-figure">
@@ -1267,14 +1283,14 @@ committed figure no longer matches the code. Each figure below lists the files i
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>The MCU on the left, the TMP117 in the middle. Each wire to the chip is coloured by the chip pin's electrical type and carries the net name and the chip pin number above it and, under it, the driver hooks that use it (and any part on the net). The boxes underneath list the supplies, the support parts and the pins this circuit leaves unconnected.</p>
-<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
+<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
 </details>
 <p>Hardware description: <a href="../hardware.yml"><code>docs/hardware.yml</code></a></p>
 <p>Drawn from:</p>
 <ul>
 <li><a href="../hardware.yml"><code>docs/hardware.yml</code></a></li>
-<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></li>
-<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></li>
+<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></li>
+<li><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></li>
 </ul>
 <h2 id="the-layers-one-of-them-yours">The layers, one of them yours<a class="headerlink" href="#the-layers-one-of-them-yours" title="Permanent link">&para;</a></h2>
 <figure class="kb-figure">
@@ -1285,13 +1301,13 @@ committed figure no longer matches the code. Each figure below lists the files i
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>Top to bottom, each arrow is a call. Your application calls one object, whose public calls are listed from the umbrella header in inc/. The core turns each call into register reads and writes and hands them to the port contract (the CRTP base in inc/*_interface.hpp), which forwards them, at compile time, to the hooks of the port class you write; your port moves the bytes on the bus. The notes on the right say which layers stay the same on every MCU and which one you write. A library without a port contract has only the first two layers.</p>
-<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a> <code>I2cInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
+<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a> <code>I2cInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
 </details>
-<p>Figure module: <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a></p>
+<p>Figure module: <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a></p>
 <p>Drawn from:</p>
 <ul>
-<li><code>public calls</code> in <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></li>
-<li><code>I2cInterface</code> in <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4a4da3adce19ab3db6c52e820871addab795618a/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></li>
+<li><code>public calls</code> in <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></li>
+<li><code>I2cInterface</code> in <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/01a80f189442ed4a1d00fb7bb7b967c688536b04/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></li>
 </ul>
 <h2 id="one-call-through-the-layers">One call through the layers<a class="headerlink" href="#one-call-through-the-layers" title="Permanent link">&para;</a></h2>
 <figure class="kb-figure">
@@ -1304,6 +1320,25 @@ committed figure no longer matches the code. Each figure below lists the files i
 <p>Three participants: your code, the core class TMP117<Port> and your port. Your code calls ReadTemperatureMilliC. The core asks the port to write the pointer and read two bytes. A result of 8000h before any conversion ends the call with NoMeasurement, and after one it is evidence of a reset. Otherwise the core multiplies the counts by 7.8125 and returns a Result holding the value 23456 and the status Ok to your code.</p>
 <p>Drawn from: <a href="../model/read-call.seq.yml"><code>docs/model/read-call.seq.yml</code></a>.</p>
 </details>
+<details class="kb-figure-steps">
+<summary>Step through this figure</summary>
+<div class="kb-walk">
+<ol class="kb-stack" id="kb-seq-read-call-2" aria-label="Participants of the figure">
+<li data-layer="app"><span><b>Your code</b></span></li>
+<li data-layer="core"><span><b>TMP117&lt;Port&gt;</b></span></li>
+<li data-layer="port"><span><b>Your port</b></span></li>
+</ol>
+<div class="kb-tour" data-stack="kb-seq-read-call-2">
+<div class="kb-tour__step" data-layer="app core"><p><strong>Your code</strong> calls <strong>TMP117&lt;Port&gt;</strong>: <code>ReadTemperatureMilliC()</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>TMP117&lt;Port&gt;</strong> calls <strong>Your port</strong>: <code>WriteRead(0x48, 00h, 2 bytes)</code></p></div>
+<div class="kb-tour__step" data-layer="port core"><p><strong>Your port</strong> answers <strong>TMP117&lt;Port&gt;</strong> with <code>true, high and low byte</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>TMP117&lt;Port&gt;</strong> and <strong>Your port</strong>: 8000h? NoMeasurement or UnexpectedReset</p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>TMP117&lt;Port&gt;</strong> and <strong>Your port</strong>: counts x 7.8125 mC</p></div>
+<div class="kb-tour__step" data-layer="core app"><p><strong>TMP117&lt;Port&gt;</strong> answers <strong>Your code</strong> with <code>Result&lt;int32_t&gt;{23456, Ok}</code></p></div>
+</div>
+</div>
+</details>
+
 <p>Hardware description: <a href="../model/read-call.seq.yml"><code>docs/model/read-call.seq.yml</code></a></p>
 <p>Drawn from:</p>
 <ul>
@@ -1431,7 +1466,7 @@ committed figure no longer matches the code. Each figure below lists the files i
   
       <script src="../assets/javascripts/bundle.c21346df.min.js"></script>
       
-    <script>
+    <script defer src="../assets/kokeb/kb-learn.js"></script><script>
     (function () {
       function fix() {
         var buttons = document.querySelectorAll(".md-version__current");
