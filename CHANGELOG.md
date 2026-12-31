@@ -6,6 +6,11 @@ version bump (a minor bump before 1.0).
 
 ## [Unreleased]
 
+### Breaking
+
+- A `ReadAlertPin()` or `Log()` hook with the wrong parameters is a compile error. It was taken for a missing hook
+  and never called. A port with such a member under a hook's name must correct its signature or rename it.
+
 ### Added
 
 - First version of the TMP117 driver (Texas Instruments TMP117, I2C), written from datasheet SNOSD82D Rev. D.
