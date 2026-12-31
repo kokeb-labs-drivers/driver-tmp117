@@ -22,7 +22,7 @@
         
       
       
-      <link rel="icon" href="../assets/kokeb/favicon.svg">
+      <link rel="icon" href="../assets/kokeb/favicon-2.svg">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
@@ -77,13 +77,14 @@
 
     
   <link rel="stylesheet" href="../assets/kokeb/kokeb.css"><link rel="stylesheet" href="../assets/kokeb/kb-learn.css">
+  <link rel="stylesheet" href="../assets/kokeb/brand-2.css">
 
     
       
     
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/inter-latin-wght-normal.woff2">
-  <link rel="stylesheet" media="print" onload="this.media='all'" href="../assets/kokeb/fonts.css">
-  <noscript><link rel="stylesheet" href="../assets/kokeb/fonts.css"></noscript>
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/plex-sans-400.woff2">
+  <link rel="stylesheet" media="print" onload="this.media='all'" href="../assets/kokeb/fonts-2.css">
+  <noscript><link rel="stylesheet" href="../assets/kokeb/fonts-2.css"></noscript>
 
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
@@ -95,8 +96,7 @@
   
   
   
-  <meta name="theme-color" content="#0e1726" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#1b2140" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0b0b0c">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Kokeb Labs">
   <meta property="og:title" content="Hardware - TMP117 Driver">
@@ -153,9 +153,7 @@
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href=".." title="TMP117 Driver" class="md-header__button md-logo" aria-label="TMP117 Driver" data-md-component="logo">
       
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false" class="kb-mark">
-    <g transform="translate(1.28 1.28) scale(0.12000)"><path d="M232,66 Q265.29,246.71 446,280 Q265.29,313.29 232,494 Q198.71,313.29 18,280 Q198.71,246.71 232,66 Z" fill="#F4B942"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#0E1726" stroke="#0E1726" stroke-width="24" stroke-linejoin="round"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#D9773B"/></g>
-  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="8 28 476 476" aria-hidden="true" focusable="false" class="kb-mark"><path d="M232,66 Q265.29,246.71 446,280 Q265.29,313.29 232,494 Q198.71,313.29 18,280 Q198.71,246.71 232,66 Z" fill="#E8B84A"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#F0CB6E"/></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
@@ -383,9 +381,7 @@
   <label class="md-nav__title" for="__drawer">
     <a href=".." title="TMP117 Driver" class="md-nav__button md-logo" aria-label="TMP117 Driver" data-md-component="logo">
       
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false" class="kb-mark">
-    <g transform="translate(1.28 1.28) scale(0.12000)"><path d="M232,66 Q265.29,246.71 446,280 Q265.29,313.29 232,494 Q198.71,313.29 18,280 Q198.71,246.71 232,66 Z" fill="#F4B942"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#0E1726" stroke="#0E1726" stroke-width="24" stroke-linejoin="round"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#D9773B"/></g>
-  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="8 28 476 476" aria-hidden="true" focusable="false" class="kb-mark"><path d="M232,66 Q265.29,246.71 446,280 Q265.29,313.29 232,494 Q198.71,313.29 18,280 Q198.71,246.71 232,66 Z" fill="#E8B84A"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#F0CB6E"/></svg>
 
     </a>
     TMP117 Driver
@@ -1154,7 +1150,7 @@ signals in both:</p>
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>The TMP117 seen from the top, in its WSON-6 package. Pin 1 is marked by the dot; the numbers run counter-clockwise from it. Each pad is coloured by the pin's electrical type (legend below). Next to it is the pin's name and, in mono, the hook of the driver's port that drives or reads it; a pin without a hook is not used by the driver. The dashed square is the exposed pad.</p>
-<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/6f7231398f25cd363e47bc1091e94eb2b18197c5/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/6f7231398f25cd363e47bc1091e94eb2b18197c5/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
+<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
 </details>
 <figure class="kb-figure">
 <img src="../diagrams/chip-outline.svg#only-light" alt="Outline of the TMP117 in WSON-6 drawn to scale from above: body 2.0 x 2.0 x 0.8 mm, pitch 0.65 mm, 6 pins and an exposed pad." width="913" height="763" loading="lazy"><img src="../diagrams/chip-outline.dark.svg#only-dark" alt="Outline of the TMP117 in WSON-6 drawn to scale from above: body 2.0 x 2.0 x 0.8 mm, pitch 0.65 mm, 6 pins and an exposed pad." width="913" height="763" loading="lazy">
@@ -1164,7 +1160,7 @@ signals in both:</p>
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>The TMP117 package seen from the top and, when the height is known, from the side, drawn to scale: 2.0 x 2.0 x 0.8 mm. The arrows carry the datasheet's dimensions, the dot marks pin 1 and the pads are numbered counter-clockwise from it, coloured by the pin's electrical type (legend below). Pads sit centred on each side at the stated pitch; the datasheet's land pattern is the reference for a board.</p>
-<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/6f7231398f25cd363e47bc1091e94eb2b18197c5/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/6f7231398f25cd363e47bc1091e94eb2b18197c5/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
+<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
 </details>
 <!-- generated: chip-pins -->
 <p>WSON-6, 6 pins and an exposed pad (5 Pin Configuration and Functions, <a href="https://www.ti.com/lit/gpn/TMP117#page=4">p. 4</a>).</p>
@@ -1265,7 +1261,7 @@ interrupt can find the pin released by that polling. The flags are kept in <code
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>The TMP117's function blocks inside its outline. Arrows between blocks carry signals or data in the direction they point (both ways where they have two heads). The package pins stand on the left and right edges with their numbers, each wired to the block it reaches.</p>
-<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/6f7231398f25cd363e47bc1091e94eb2b18197c5/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/6f7231398f25cd363e47bc1091e94eb2b18197c5/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
+<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
 </details>
 <p>The temperature sensor is an internal bipolar transistor and an ADC. The control logic and its oscillator run the
 conversion cycle, the register bank holds the settings and the result, and the EEPROM supplies the register values at
@@ -1279,7 +1275,7 @@ power-up. The serial interface is I2C and SMBus compatible.</p>
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>A schematic. The MCU is on the left, each of its pins level with the chip pin it connects to; above each wire is the hook of the driver's port that drives or reads it. Supply pins point up to their supply and decoupling, ground pins down. Pins on the right carry the loads and the pins tied to a supply or ground; a cross marks a pin left open. A dot is a junction; wires that cross without a dot are not connected.</p>
-<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/6f7231398f25cd363e47bc1091e94eb2b18197c5/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/6f7231398f25cd363e47bc1091e94eb2b18197c5/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
+<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
 </details>
 <!-- generated: chip-parts -->
 <table>
@@ -1373,7 +1369,7 @@ averaging is high and the cycle is short.</p>
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>One I2C register word of the TMP117, 24 bits in a row from the most significant (left, sent first) to the least significant (right). Each row is one kind of frame; each coloured box a field, with its first and last bit number under it.</p>
-<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/6f7231398f25cd363e47bc1091e94eb2b18197c5/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/6f7231398f25cd363e47bc1091e94eb2b18197c5/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
+<p>Drawn from: <a href="../hardware.yml"><code>docs/hardware.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a>.</p>
 </details>
 <figure class="kb-figure">
 <img src="../diagrams/bus-frame.svg#only-light" alt="Sequence of one I2C register read: the host sends START, the write address and the pointer 00h of Temp_Result, repeats START with the read address, the TMP117 returns two bytes and the host ends with NACK and STOP." width="477" height="343" loading="lazy"><img src="../diagrams/bus-frame.dark.svg#only-dark" alt="Sequence of one I2C register read: the host sends START, the write address and the pointer 00h of Temp_Result, repeats START with the read address, the TMP117 returns two bytes and the host ends with NACK and STOP." width="477" height="343" loading="lazy">
@@ -1556,7 +1552,7 @@ of the driver is in the datasheet: <a href="../datasheet/">Datasheet map</a>.</p
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/6f7231398f25cd363e47bc1091e94eb2b18197c5/inc/tmp117_registers.hpp"><code>inc/tmp117_registers.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117_registers.hpp"><code>inc/tmp117_registers.hpp</code></a></td>
 <td>The register map as the driver uses it, with datasheet section numbers</td>
 </tr>
 </tbody>
