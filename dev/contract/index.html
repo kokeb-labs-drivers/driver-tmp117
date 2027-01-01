@@ -82,7 +82,7 @@
     
       
     
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/plex-sans-400.woff2">
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/kb-sans-400.woff2">
   <link rel="stylesheet" media="print" onload="this.media='all'" href="../assets/kokeb/fonts-2.css">
   <noscript><link rel="stylesheet" href="../assets/kokeb/fonts-2.css"></noscript>
 
@@ -1200,7 +1200,7 @@ this page states only what is specific to it. A change to anything here is a bre
 <h2 id="switch-off-decision-table">Switch-off decision table<a class="headerlink" href="#switch-off-decision-table" title="Permanent link">&para;</a></h2>
 <p>The specification of <code>Deinitialize()</code> and <code>SetMode(Mode::Shutdown)</code>; the code follows it row by row (<code>switchOff()</code>
 and <code>lockBeforeSwitchOff()</code> in <code>src/tmp117.ipp</code>), and each row has a test in
-<a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/tests/test_switch_off.cpp"><code>tests/test_switch_off.cpp</code></a> named after it. An EEPROM_UL reply is <em>clean</em> when bits
+<a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4213952f0a96d2ab5c51d973add4d2947bcc238b/tests/test_switch_off.cpp"><code>tests/test_switch_off.cpp</code></a> named after it. An EEPROM_UL reply is <em>clean</em> when bits
 13:0 read 0 (Table 7-10, p. 30); a failed read and a reply with any of those bits set are <em>no evidence</em>. A clean reply
 is <em>busy</em> when EEPROM_Busy (bit 14) reads 1, whatever EUN reads. <code>R</code> is a read of EEPROM_UL, <code>L</code> the lock write
 (EEPROM_UL = 0000h), <code>S</code> the Configuration write with MOD = 01, <code>C</code> a Configuration write of <code>SetMode()</code> (MOD = 01 from
@@ -1774,6 +1774,11 @@ in <a href="../examples/"><code>examples/esp32</code></a> is an example, not par
         }
         return (text ? text + ": table" : "Table") + ", scrolls sideways";
       }
+      function more(w) {
+        var rest = w.scrollWidth - w.clientWidth, left = Math.abs(w.scrollLeft);
+        w.classList.toggle("kb-more-left", rest > 1 && left > 1);
+        w.classList.toggle("kb-more-right", rest > 1 && left < rest - 1);
+      }
       function scrollable() {
         var wraps = document.querySelectorAll(".md-typeset__scrollwrap");
         for (var i = 0; i < wraps.length; i++) {
@@ -1787,6 +1792,7 @@ in <a href="../examples/"><code>examples/esp32</code></a> is an example, not par
             w.removeAttribute("role");
             w.removeAttribute("aria-label");
           }
+          more(w);
         }
       }
       var timer = 0;
@@ -1794,6 +1800,10 @@ in <a href="../examples/"><code>examples/esp32</code></a> is an example, not par
       scrollable();
       window.addEventListener("resize", later);
       window.addEventListener("load", later);
+      document.addEventListener("scroll", function (e) {
+        var w = e.target;
+        if (w.classList && w.classList.contains("md-typeset__scrollwrap")) { more(w); }
+      }, {capture: true, passive: true});
       if (window.MutationObserver) {
         new MutationObserver(later).observe(document.body, {childList: true, subtree: true});
       }

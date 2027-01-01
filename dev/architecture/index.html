@@ -82,7 +82,7 @@
     
       
     
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/plex-sans-400.woff2">
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/kb-sans-400.woff2">
   <link rel="stylesheet" media="print" onload="this.media='all'" href="../assets/kokeb/fonts-2.css">
   <noscript><link rel="stylesheet" href="../assets/kokeb/fonts-2.css"></noscript>
 
@@ -996,7 +996,7 @@
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>Top to bottom, each arrow is a call. Your application calls one object, whose public calls are listed from the umbrella header in inc/. The core turns each call into register reads and writes and hands them to the port contract (the CRTP base in inc/*_interface.hpp), which forwards them, at compile time, to the hooks of the port class you write; your port moves the bytes on the bus. The notes on the right say which layers stay the same on every MCU and which one you write. A library without a port contract has only the first two layers.</p>
-<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a> <code>I2cInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
+<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4213952f0a96d2ab5c51d973add4d2947bcc238b/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4213952f0a96d2ab5c51d973add4d2947bcc238b/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a> <code>I2cInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4213952f0a96d2ab5c51d973add4d2947bcc238b/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
 </details>
 <h2 id="layers">Layers<a class="headerlink" href="#layers" title="Permanent link">&para;</a></h2>
 <table>
@@ -1010,17 +1010,17 @@
 <tbody>
 <tr>
 <td>Core</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/src/tmp117.ipp"><code>src/tmp117.ipp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4213952f0a96d2ab5c51d973add4d2947bcc238b/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4213952f0a96d2ab5c51d973add4d2947bcc238b/src/tmp117.ipp"><code>src/tmp117.ipp</code></a></td>
 <td>Lifecycle, the shadow of the chip's registers, conversions, the flag latch, reset evidence, the EEPROM sequence, timeouts, errors</td>
 </tr>
 <tr>
 <td>Types and registers</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117_types.hpp"><code>inc/tmp117_types.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117_registers.hpp"><code>inc/tmp117_registers.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4213952f0a96d2ab5c51d973add4d2947bcc238b/inc/tmp117_types.hpp"><code>inc/tmp117_types.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4213952f0a96d2ab5c51d973add4d2947bcc238b/inc/tmp117_registers.hpp"><code>inc/tmp117_registers.hpp</code></a></td>
 <td><code>Error</code>, <code>Result&lt;T&gt;</code>, <code>Config</code>, the cycle-time table, unit conversion; the register map and the bit fields</td>
 </tr>
 <tr>
 <td>Port contract</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4213952f0a96d2ab5c51d973add4d2947bcc238b/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></td>
 <td>The CRTP base, the <code>I2cPort</code> concept, the bus requirements, <code>RegisterBus</code> (pointer and word framing)</td>
 </tr>
 <tr>
@@ -1030,7 +1030,7 @@
 </tr>
 <tr>
 <td>Kconfig layer</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117_kconfig.hpp"><code>inc/tmp117_kconfig.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4213952f0a96d2ab5c51d973add4d2947bcc238b/inc/tmp117_kconfig.hpp"><code>inc/tmp117_kconfig.hpp</code></a></td>
 <td>Optional: a <code>Config</code> from ESP-IDF menuconfig</td>
 </tr>
 </tbody>
@@ -1099,19 +1099,19 @@
 <tbody>
 <tr>
 <td>The public API</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4213952f0a96d2ab5c51d973add4d2947bcc238b/inc/tmp117.hpp"><code>inc/tmp117.hpp</code></a></td>
 </tr>
 <tr>
 <td>How a call is implemented</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/src/tmp117.ipp"><code>src/tmp117.ipp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4213952f0a96d2ab5c51d973add4d2947bcc238b/src/tmp117.ipp"><code>src/tmp117.ipp</code></a></td>
 </tr>
 <tr>
 <td>Register addresses and bits</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117_registers.hpp"><code>inc/tmp117_registers.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4213952f0a96d2ab5c51d973add4d2947bcc238b/inc/tmp117_registers.hpp"><code>inc/tmp117_registers.hpp</code></a></td>
 </tr>
 <tr>
 <td>The port contract</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/f672f1ea290dd6e364582f3bd313435d36737c11/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmp117/blob/4213952f0a96d2ab5c51d973add4d2947bcc238b/inc/tmp117_i2c_interface.hpp"><code>inc/tmp117_i2c_interface.hpp</code></a></td>
 </tr>
 </tbody>
 </table>
@@ -1268,6 +1268,11 @@
         }
         return (text ? text + ": table" : "Table") + ", scrolls sideways";
       }
+      function more(w) {
+        var rest = w.scrollWidth - w.clientWidth, left = Math.abs(w.scrollLeft);
+        w.classList.toggle("kb-more-left", rest > 1 && left > 1);
+        w.classList.toggle("kb-more-right", rest > 1 && left < rest - 1);
+      }
       function scrollable() {
         var wraps = document.querySelectorAll(".md-typeset__scrollwrap");
         for (var i = 0; i < wraps.length; i++) {
@@ -1281,6 +1286,7 @@
             w.removeAttribute("role");
             w.removeAttribute("aria-label");
           }
+          more(w);
         }
       }
       var timer = 0;
@@ -1288,6 +1294,10 @@
       scrollable();
       window.addEventListener("resize", later);
       window.addEventListener("load", later);
+      document.addEventListener("scroll", function (e) {
+        var w = e.target;
+        if (w.classList && w.classList.contains("md-typeset__scrollwrap")) { more(w); }
+      }, {capture: true, passive: true});
       if (window.MutationObserver) {
         new MutationObserver(later).observe(document.body, {childList: true, subtree: true});
       }
